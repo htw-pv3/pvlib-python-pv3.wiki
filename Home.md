@@ -1,3 +1,1 @@
-# Welcome to the pvlib-python-pv3 wiki!
-
-Hier findet ihr eine kurze Vorstellung zur PV-Anlage [SonnJA!](https://github.com/htw-pv3/pvlib-python-pv3/wiki/Was-ist-SonnJA!-%3F)
+This wiki is part of the course "PV3 solar systems and plants". The goal of this course is to compare multiple software tools for simulating photovoltaic systems using HTW's own solar system [SonnJA!](https://github.com/htw-pv3/pvlib-python-pv3/wiki/Was-ist-SonnJA!-%3F), one of which is [PV Lib](https://github.com/htw-pv3/pvlib-python-pv3/wiki/PV-Lib). 
