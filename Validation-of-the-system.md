@@ -1,0 +1,1 @@
+To validate our modelling system in [PV Lib](https://github.com/htw-pv3/pvlib-python-pv3/wiki/PV-Lib) we make use of the monitoring data from the converters of [SonnJa!](https://github.com/htw-pv3/pvlib-python-pv3/wiki/What-is-SonnJA!%3F). Therefore we compare the grid feed-in of simulation and monitoring in the period of one year.
