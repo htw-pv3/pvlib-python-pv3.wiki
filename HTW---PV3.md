@@ -1,0 +1,3 @@
+This wiki is part of the course "PV3 - Simulation of solar systems and solar power plants " at HTW's master program Renewable Energies. 
+
+The goal of this course is to compare multiple software tools for simulating photovoltaic systems, one of which is [pvlib](https://github.com/htw-pv3/pvlib-python-pv3/wiki/PV-Lib), using HTW's solar system [SonnJA!](https://github.com/htw-pv3/pvlib-python-pv3/wiki/Was-ist-SonnJA!-%3F) as reference. 
